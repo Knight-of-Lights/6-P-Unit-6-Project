@@ -12,7 +12,18 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+ 
+  //bottom rung
+quad(50,350,350,350,280,250,120,250);
 
+//middle
+quad(70,270,330,270,240,175,150,175,);
+
+//next
+quad(90,220,310,220,240,200,140,200,);
+
+//trunk
+rect(180,350,30,50);
   
 
 }
